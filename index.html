@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crownfell</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Crownfell and Crownfell: Last Stand, for your phone.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Crownfell">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <section id="menu" class="screen on">
+    <div class="menubg"></div>
+    <div class="menuin">
+      <div class="brand">
+        <img class="crown" src="assets/crown.webp" alt="">
+        <img class="logo" src="assets/logo.webp" alt="Crownfell">
+        <p>The monarchy has crumbled. The realm is in chaos.</p>
+      </div>
+      <button class="tile resume" id="mResume" hidden><b>Resume</b><span id="resumeInfo"></span></button>
+      <button class="tile h2h" data-mode="h2h"><b>Head to Head</b><span>Two players, one phone</span></button>
+      <button class="tile cpu" data-mode="cpu"><b>CPU Opponent</b><span>Three difficulty levels</span></button>
+      <button class="tile solo" data-mode="solo"><b>Last Stand</b><span>Solo: four cards against thirteen</span></button>
+      <div class="menurow">
+        <button id="mRules">How to play</button>
+        <button id="mCards">Cards</button>
+        <button id="mSettings">Settings</button>
+      </div>
+      <p class="credit">Design: Mike Berg. Art: Strega Wolf van den Berg.<br>We Heart Games, weheart.games/crownfell</p>
+    </div>
+  </section>
+
+  <section id="game" class="screen">
+    <header id="bar">
+      <button id="bMenu" aria-label="Menu"><i></i><i></i><i></i></button>
+      <div id="status" aria-live="polite"></div>
+      <button id="bRules" aria-label="How to play">?</button>
+    </header>
+    <div id="stage">
+      <div id="mat"></div>
+      <div id="cards"></div>
+      <div id="marks"></div>
+      <div id="fx"></div>
+      <div id="deckBadge"></div>
+      <div id="discBadge"></div>
+      <div id="tap"></div>
+    </div>
+    <footer id="panel"></footer>
+  </section>
+
+  <div id="sheet" class="overlay"><div class="box"></div></div>
+  <div id="page" class="overlay"><div class="box"></div></div>
+  <div id="zoom" class="overlay"></div>
+  <div id="coin" class="overlay"></div>
+  <div id="result" class="overlay"></div>
+  <div id="toast"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
